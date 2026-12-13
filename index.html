@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SCIENTIST => Dr. APJ Abdul Kalam</title>
+    <style>
+        * {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif;
+            box-sizing: border-box;
+        }
+        body {
+            margin: 15px;
+        }
+        h1 {
+            text-align: center;
+            color: blue;
+        }
+        p {
+            line-height: 1.6;
+        }
+        .underlineHeading {
+            text-decoration: underline;
+        }
+        .headingFont27 {
+            font-size: 27px;
+        }
+        #achievement {
+            background-color: lightgray;
+            padding: 15px;
+        }
+        .btn {
+            background-color: black;
+            border: 1px dashed red;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            outline: 5px solid black;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: white;
+            color: black;
+            outline: 5px solid white;
+        }
+        .headerImage {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 25px auto;
+            padding: 10px;
+        }
+        .headerImage img {
+            width: 85%;
+            max-width: 950px;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px gray;
+        }
+        .youtubeVideo {
+            text-align: center;
+            margin: 30px auto;
+        }
+        .youtubeVideo iframe {
+            width: 85%;
+            max-width: 850px;
+            aspect-ratio: 16 / 9;
+            border: none;
+            border-radius: 10px;
+        }
+        .gallery {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 25px;
+        }
+        .gallery img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+            transition: 0.3s;
+        }
+        .imageOne {
+            border-radius: 50%;
+        }
+        .imageTwo {
+            border-radius: 0px 40px 0px 40px;
+        }
+        .imageTwo:hover {
+            border-radius: 40px 0px 40px 0px;
+        }
+        .imageThree {
+            border: 5px solid gray;
+        }
+        .imageThree:hover {
+            border-radius: 10px;
+        }
+        .imageFour {
+            border: 3px dashed red;
+            border-radius: 10px;
+        }
+        .gallery img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px gray;
+        }
+        #imgGal {
+            text-align: center;
+        }
+        #imgGal audio {
+            width: 350px;
+            max-width: 90%;
+            margin: 15px auto;
+        }
+        #imgGal video {
+            width: 85%;
+            max-width: 650px;
+            height: auto;
+            border-radius: 10px;
+            margin: 15px auto;
+        }
+        table {
+            width: 90%;
+            border-collapse: collapse;
+            margin: auto;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: navy;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: lightgray;
+        }
+        img, iframe, video {
+            max-width: 100%;
+        }
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#imgGal">Image Gallery</a></li>
+            <li><a href="#achievement">Achievements</a></li>
+            <li><a href="#award">Awards</a></li>
+            <li><a href="#books">Books</a></li>
+            <li><a href="#journey">Life Journey</a></li>
+            <li><a href="#location">Memorial Location</a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <h1 style="color:red; text-align:center;">
+            <span title="Missile Man of India">DR. APJ ABDUL KALAM</span>
+        </h1>
+        <hr>
+        <p title="Information about Abdul Kalam">
+            <b>Dr. APJ Abdul Kalam</b>, born on 15 October 1931,
+            was an <i>Indian aerospace scientist</i> and the
+            <u>11th President of India</u> from 2002 to 2007.
+            He was popularly known as the <b>Missile Man of India</b>
+            for his contributions to India's missile programmes.
+            He inspired millions of students through his thoughts,
+            achievements and motivational speeches.
+        </p>
+
+        <div style="text-align:center; margin-bottom:20px;">
+            <button class="btn"
+                onclick="window.open('https://en.wikipedia.org/wiki/A._P._J._Abdul_Kalam')">
+                READ MORE INFORMATION
+            </button>
+        </div>
+
+        <!-- YouTube Video -->
+        <div class="youtubeVideo">
+            <h1>Inspirational YouTube Video</h1>
+            <iframe
+                src="https://www.youtube.com/embed/LEtP7HgGTu0"
+                title="APJ Abdul Kalam Inspirational Speech"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write;
+                encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+            <p>
+                <a href="https://youtu.be/LEtP7HgGTu0"
+                   target="_blank" rel="noopener">
+                    Watch Video on YouTube
+                </a>
+            </p>
+        </div>
+    </header>
+
+    <marquee behavior="scroll" direction="left">
+        MISSILE MAN OF INDIA | PEOPLE'S PRESIDENT | BHARAT RATNA
+    </marquee>
+
+    <!-- Header Image -->
+    <section>
+        <div class="headerImage">
+            <img src="./assets/header.jpeg" alt="APJ Abdul Kalam">
+        </div>
+    </section>
+
+    <!-- Image Gallery -->
+    <section id="imgGal">
+        <h1>Image Gallery</h1>
+        <div class="gallery">
+            <img src="./assets/kalam1.jpeg"
+                 alt="Abdul Kalam Portrait" class="imageOne">
+            <img src="./assets/kalam2.jpeg"
+                 alt="Kalam with Students" class="imageTwo">
+            <img src="./assets/kalam3.jpeg"
+                 alt="President Kalam" class="imageThree">
+            <img src="./assets/kalam4.jpeg"
+                 alt="Scientist Kalam" class="imageFour">
+        </div>
+
+        <!-- MP3 Audio -->
+        <h3>Inspirational Speech - Audio</h3>
+        <audio controls>
+            <source src="./assets/kalam_speech.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+        <!-- Local MP4 Video -->
+        <h3>Inspirational Video</h3>
+        <video controls>
+            <source src="./assets/kalam_video.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+    </section>
+
+    <section id="achievement">
+        <h1>Achievements</h1>
+        <h3>Scientific Achievements</h3>
+        <ol>
+            <li>Worked as a scientist at DRDO and ISRO.</li>
+            <li>Led the development of SLV-III.</li>
+            <li>Helped launch the Rohini satellite in 1980.</li>
+            <li>Led the Integrated Guided Missile Development Programme.</li>
+            <li>Contributed to Agni and Prithvi missile development.</li>
+            <li>Played an important role in Pokhran-II in 1998.</li>
+        </ol>
+        <h3>Presidential and Educational Contributions</h3>
+        <ol>
+            <li>Served as India's 11th President from 2002 to 2007.</li>
+            <li>Promoted education, science and technology.</li>
+            <li>Presented the vision of India 2020.</li>
+            <li>Inspired millions of students across India.</li>
+        </ol>
+    </section>
+
+    <section id="award">
+        <h1>Awards and Honours</h1>
+        <h4 class="underlineHeading headingFont27">National Honours</h4>
+        <pre>
+    * Padma Bhushan (1981)
+    * Padma Vibhushan (1990)
+    * Bharat Ratna (1997)
+    * Veer Savarkar Award (1998)
+        </pre>
+        <h4 class="underlineHeading">International Honours</h4>
+        <pre>
+    * King Charles II Medal (2007)
+    * Hoover Medal (2009)
+    * Von Braun Award (2013)
+        </pre>
+    </section>
+
+    <section id="books">
+        <h1>Famous Books</h1>
+        <ul>
+            <li>Wings of Fire</li>
+            <li>India 2020</li>
+            <li>Ignited Minds</li>
+            <li>Turning Points</li>
+            <li>My Journey</li>
+            <li>Indomitable Spirit</li>
+        </ul>
+    </section>
+
+    <section id="journey">
+        <h1>From Rameswaram to Rashtrapati Bhavan</h1>
+        <table>
+            <tr>
+                <th>Sr. No.</th>
+                <th>Year</th>
+                <th>Life Event</th>
+            </tr>
+            <tr><td>1</td><td>1931</td><td>Born in Rameswaram</td></tr>
+            <tr><td>2</td><td>1954</td><td>Graduated in Physics</td></tr>
+            <tr><td>3</td><td>1960</td><td>Joined DRDO</td></tr>
+            <tr><td>4</td><td>1969</td><td>Joined ISRO</td></tr>
+            <tr><td>5</td><td>1980</td><td>Rohini Satellite Launch</td></tr>
+            <tr><td>6</td><td>1997</td><td>Received Bharat Ratna</td></tr>
+            <tr><td>7</td><td>1998</td><td>Pokhran-II Nuclear Tests</td></tr>
+            <tr><td>8</td><td>2002</td><td>Became President of India</td></tr>
+            <tr><td>9</td><td>2007</td><td>Returned to Teaching</td></tr>
+            <tr><td>10</td><td>2015</td><td>Passed Away at IIM Shillong</td></tr>
+        </table>
+    </section>
+
+    <article>
+        <h1>Inspiring Journey</h1>
+        <p>
+            Dr. Abdul Kalam came from a humble family in Rameswaram.
+            Through hard work and dedication, he became a great scientist
+            and the President of India. He dedicated his life to science,
+            education and national development. He passed away on
+            27 July 2015 while delivering a lecture at IIM Shillong.
+        </p>
+        <blockquote>
+            <i>"You have to dream before your dreams can come true."</i>
+            <b>— Dr. APJ Abdul Kalam</b>
+        </blockquote>
+    </article>
+    <br>
+
+    <section id="location">
+        <h1 class="underlineHeading">APJ Abdul Kalam National Memorial</h1>
+        <p align="center">Pei Karumbu, Rameswaram, Tamil Nadu, India.</p>
+        <div align="center">
+            <iframe
+                src="https://maps.google.com/maps?q=APJ%20Abdul%20Kalam%20National%20Memorial%20Rameswaram&z=15&output=embed"
+                width="600" height="450" style="border:0;"
+                loading="lazy" allowfullscreen
+                title="APJ Abdul Kalam National Memorial">
+            </iframe>
+        </div>
+    </section>
+
+    <div align="right">
+        <a href="#home">Go To Top</a>
+    </div>
+    <hr>
+    <footer>
+        Copyright &copy; Batch 106 | Tribute to Dr. APJ Abdul Kalam
+    </footer>
+</body>
+</html>
